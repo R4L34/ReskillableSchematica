@@ -1,0 +1,16 @@
+[
+{
+  "modid": "reskillable_schematica",
+  "name": "Reskillable Schematica,
+  "description": "Allows you to set the Reskillable Skill Requirements for Schematica.",
+  "version": "1.0",
+  "mcversion": "1.12.2",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["R4L_34"],
+  "credits": "R4L_34 for making this mod!",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
