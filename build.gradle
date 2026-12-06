@@ -78,9 +78,9 @@ dependencies {
     // that the dep is a ForgeGradle 'patcher' dependency. And it's patches will be applied.
     // The userdev artifact is a special name and will get all sorts of transformations applied to it.
     minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2859'
-	compileOnly fg.deobf(name: 'Reskillable-1.12.2-1.13.0', ext: 'jar')
-	compileOnly fg.deobf(name: 'Schematica-1.12.2-1.8.0.169-universal', ext: 'jar')
-	compileOnly fg.deobf(name: 'LunatriusCore-1.12.2-1.2.0.42-universal', ext: 'jar')
+	compile fg.deobf(name: 'Reskillable-1.12.2-1.13.0', ext: 'jar')
+	compile fg.deobf(name: 'Schematica-1.12.2-1.8.0.169-universal', ext: 'jar')
+	compile fg.deobf(name: 'LunatriusCore-1.12.2-1.2.0.42-universal', ext: 'jar')
 
     // You may put jars on which you depend on in ./libs or you may define them like so..
     // compile "some.group:artifact:version:classifier"
